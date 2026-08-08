@@ -1,0 +1,24 @@
+[06-08-2026 10:53:48 am]
+User : hi
+Bot  : Hello, thanuja! How can I help you today?
+------------------------------------------------
+[06-08-2026 10:53:57 am]
+User : what is java
+Bot  : Java is a high-level, object-oriented programming language. It is widely used for backend, web, desktop, Android, and enterprise application development.
+------------------------------------------------
+[06-08-2026 10:54:02 am]
+User : what is html
+Bot  : HTML stands for HyperText Markup Language. It defines the structure of web pages.
+------------------------------------------------
+[06-08-2026 10:54:17 am]
+User : tell me a joke
+Bot  : Why do programmers prefer dark mode? Because light attracts bugs!
+------------------------------------------------
+[06-08-2026 10:54:30 am]
+User : what is the current time
+Bot  : The current time is 10:54 am.
+------------------------------------------------
+[06-08-2026 10:54:40 am]
+User : motivate me
+Bot  : Do not fear mistakes. Every error teaches you something valuable.
+------------------------------------------------
